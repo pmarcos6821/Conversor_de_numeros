@@ -35,7 +35,7 @@
             lblHexadecimal = new Label();
             lblBinario = new Label();
             label4 = new Label();
-            label3 = new Label();
+            lblOctal = new Label();
             label5 = new Label();
             SuspendLayout();
             // 
@@ -101,14 +101,14 @@
             label4.TabIndex = 5;
             label4.Text = "Binario =";
             // 
-            // label3
+            // lblOctal
             // 
-            label3.AutoSize = true;
-            label3.Location = new Point(205, 287);
-            label3.Name = "label3";
-            label3.Size = new Size(95, 32);
-            label3.TabIndex = 8;
-            label3.Text = "lblOctal";
+            lblOctal.AutoSize = true;
+            lblOctal.Location = new Point(205, 287);
+            lblOctal.Name = "lblOctal";
+            lblOctal.Size = new Size(118, 32);
+            lblOctal.TabIndex = 8;
+            lblOctal.Text = "Resultado";
             // 
             // label5
             // 
@@ -124,7 +124,7 @@
             AutoScaleDimensions = new SizeF(13F, 32F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
-            Controls.Add(label3);
+            Controls.Add(lblOctal);
             Controls.Add(label5);
             Controls.Add(lblBinario);
             Controls.Add(label4);
@@ -148,7 +148,7 @@
         private Label lblHexadecimal;
         private Label lblBinario;
         private Label label4;
-        private Label label3;
+        private Label lblOctal;
         private Label label5;
     }
 }
